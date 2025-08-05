@@ -1,0 +1,104 @@
+.grid {
+  display: grid;
+  width: 100%;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.gridCols1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.gridCols2 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.gridCols3 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.gridCols4 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.gapSm {
+  gap: 1.25rem;
+}
+
+.gapMd {
+  gap: 2rem;
+}
+
+.gapLg {
+  gap: 2.5rem;
+}
+
+.gridItem {
+  grid-column: span 1 / span 1;
+  transition: all 0.3s ease;
+}
+
+.gridItem:hover {
+  transform: translateY(-2px);
+}
+
+.span1 {
+  grid-column: span 1 / span 1;
+}
+
+.span2 {
+  grid-column: span 1 / span 1;
+}
+
+.span3 {
+  grid-column: span 1 / span 1;
+}
+
+.span4 {
+  grid-column: span 1 / span 1;
+}
+
+/* Tablet breakpoint */
+@media (min-width: 768px) {
+  .gridCols2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .gridCols3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .gridCols4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .span2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+/* Desktop breakpoint */
+@media (min-width: 1024px) {
+  .gridCols2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .gridCols3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  
+  .gridCols4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  
+  .span2 {
+    grid-column: span 2 / span 2;
+  }
+  
+  .span3 {
+    grid-column: span 3 / span 3;
+  }
+  
+  .span4 {
+    grid-column: span 4 / span 4;
+  }
+}
